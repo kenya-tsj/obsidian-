@@ -1,0 +1,10 @@
+[
+  {"name":"kepano-obsidian","repo":"kepano/kepano-obsidian","stars":"6.3K","order":1,"role":"保管庫テンプレート","summary":"Steph Ango（kepano）が実際に使っているフォルダ構成とルール。ボトムアップ型で、フォルダは最小限、分類は `categories` プロパティとBasesで行う。","try":"このリポジトリ自体がkepano-obsidianをベースにした保管庫。`Categories/` `References/` `Templates/` の構成をそのまま採用。"},
+  {"name":"obsidian-skills","repo":"obsidianmd/obsidian-skills","stars":"53.4K","order":2,"role":"AI連携","summary":"Claude Codeなどのエージェントが、Obsidian流Markdown・Bases・JSON Canvas・CLI・Defuddle・Knapを正しく扱えるようにするスキル集（7個）。","try":"`.claude/skills/` に配置済み。このリポジトリでClaude Codeを開けば自動で使える。今回のノート・Base・Canvasはこのスキルに従って生成した。"},
+  {"name":"Minimal","repo":"kepano/obsidian-minimal","stars":"5.4K","order":3,"role":"テーマ","summary":"kepano自身がデザインしたテーマ。余白とタイポグラフィ重視で、cssclassesでカード表示などの切替も可能。","try":"`.obsidian/themes/Minimal/` に同梱し、`appearance.json` で有効化済み。保管庫を開くだけで適用される。"},
+  {"name":"Importer","repo":"obsidianmd/obsidian-importer","stars":"1.7K","order":4,"role":"移行","summary":"Notion・Evernote・Apple Notes・OneNote・Google Keep・Bear・Roam・Logseq・CSV・HTMLなど20近い形式からMarkdownへ変換する公式プラグイン。","try":"ソースで対応形式を確認（`src/formats/`）。Obsidianアプリ内で動くため、実際の取り込みはデスクトップで「コミュニティプラグイン→Importer」から。"},
+  {"name":"Web Clipper","repo":"obsidianmd/obsidian-clipper","stars":"5.5K","order":5,"role":"Web保存","summary":"ブラウザ拡張。記事をワンクリックでMarkdownノート化。本文抽出エンジンはDefuddle、テンプレートエンジンはKnapと共通。","try":"同じエンジンのCLI版（defuddle + knap）で `Clippings/` にノートを生成するパイプラインを実演。"},
+  {"name":"JSON Canvas","repo":"obsidianmd/jsoncanvas","stars":"3.9K","order":6,"role":"キャンバス","summary":"無限キャンバスのオープン仕様（`.canvas`）。nodes と edges の単純なJSONなので、AIやスクリプトで生成しやすい。","try":"`Obsidianエコシステム.canvas` をスキルに従ってスクリプト生成し、仕様どおりか検証済み。"},
+  {"name":"Obsidian Help","repo":"obsidianmd/obsidian-help","stars":"1.9K","order":7,"role":"ドキュメント","summary":"公式ヘルプのソース。言語ごとに独立した保管庫になっており、日本語版（ja/）もある。","try":"`scripts/fetch-help-ja.sh` で日本語版だけを `Help/` に取得できる（約30MB）。保管庫内検索で公式ドキュメントを引ける。"},
+  {"name":"Sample Plugin","repo":"obsidianmd/obsidian-sample-plugin","stars":"4.6K","order":8,"role":"プラグイン開発","summary":"自作プラグインの公式テンプレート（TypeScript + esbuild）。","try":"これをベースに「クイックログ」プラグインを作成・ビルドし、`.obsidian/plugins/quick-log/` に同梱。"}
+]

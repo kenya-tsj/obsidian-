@@ -1,0 +1,15 @@
+# obsidian (per-device UI state)
+.obsidian/hotkeys.json
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/core-plugins-migration.json
+.obsidian/plugins/*/data.json
+
+# plugin build deps
+node_modules/
+
+# Obsidian Help (fetched by scripts/fetch-help-ja.sh)
+Help/
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store

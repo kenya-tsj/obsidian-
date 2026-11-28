@@ -1,0 +1,9 @@
+{
+	"id": "quick-log",
+	"name": "Quick Log",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "一行メモを時刻付きで今日のデイリーノートの「## Log」に追記します。",
+	"author": "obsidian- vault",
+	"isDesktopOnly": false
+}
