@@ -1,0 +1,49 @@
+filters:
+  and:
+    - note.categories.contains(link("Apps"))
+    - '!file.name.contains("Template")'
+formulas:
+  star_count: 'number(stars.replace("K", "")) * 1000'
+  github: 'link(url, repo)'
+properties:
+  file.name:
+    displayName: 名前
+  note.role:
+    displayName: 役割
+  note.stars:
+    displayName: スター
+  note.order:
+    displayName: "#"
+  formula.star_count:
+    displayName: スター数
+  formula.github:
+    displayName: GitHub
+views:
+  - type: table
+    name: 8つのリポジトリ
+    order:
+      - order
+      - file.name
+      - role
+      - formula.star_count
+      - formula.github
+    sort:
+      - property: order
+        direction: ASC
+    summaries:
+      formula.star_count: Sum
+  - type: table
+    name: スター順
+    order:
+      - file.name
+      - formula.star_count
+      - role
+    sort:
+      - property: formula.star_count
+        direction: DESC
+  - type: cards
+    name: カード
+    order:
+      - file.name
+      - role
+      - stars

@@ -1,0 +1,223 @@
+{
+	"nodes": [
+		{
+			"id": "5b3f58406a461357",
+			"type": "group",
+			"x": -30,
+			"y": 170,
+			"width": 360,
+			"height": 400,
+			"label": "① 土台をつくる",
+			"color": "4"
+		},
+		{
+			"id": "8a21cd02f62f3092",
+			"type": "file",
+			"file": "References/kepano-obsidian.md",
+			"x": 0,
+			"y": 220,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "67f02dad08baf357",
+			"type": "file",
+			"file": "References/Minimal.md",
+			"x": 0,
+			"y": 390,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "1807335615c96b7f",
+			"type": "group",
+			"x": 390,
+			"y": 170,
+			"width": 360,
+			"height": 400,
+			"label": "② 情報を入れる",
+			"color": "5"
+		},
+		{
+			"id": "f9870c185e2facac",
+			"type": "file",
+			"file": "References/Importer.md",
+			"x": 420,
+			"y": 220,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "226750a97139100b",
+			"type": "file",
+			"file": "References/Web Clipper.md",
+			"x": 420,
+			"y": 390,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "21d40d2aad9fb7c9",
+			"type": "group",
+			"x": 810,
+			"y": 170,
+			"width": 360,
+			"height": 400,
+			"label": "③ 考える・整理する",
+			"color": "6"
+		},
+		{
+			"id": "8394d4c9555698d2",
+			"type": "file",
+			"file": "References/JSON Canvas.md",
+			"x": 840,
+			"y": 220,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "ae13419e4fcc44c0",
+			"type": "file",
+			"file": "References/Obsidian Help.md",
+			"x": 840,
+			"y": 390,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "00a2e8f0d150da9f",
+			"type": "group",
+			"x": 1230,
+			"y": 170,
+			"width": 360,
+			"height": 400,
+			"label": "④ 拡張・自動化",
+			"color": "2"
+		},
+		{
+			"id": "e44318321744f7e6",
+			"type": "file",
+			"file": "References/obsidian-skills.md",
+			"x": 1260,
+			"y": 220,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "afce573178bb2f71",
+			"type": "file",
+			"file": "References/Sample Plugin.md",
+			"x": 1260,
+			"y": 390,
+			"width": 300,
+			"height": 130
+		},
+		{
+			"id": "7ba52300426e4494",
+			"type": "text",
+			"x": 420,
+			"y": -80,
+			"width": 720,
+			"height": 180,
+			"color": "3",
+			"text": "# Obsidian × Claude Code\n\nkepanoが公開した8つのリポジトリを、このリポジトリで実際に組み合わせたマップ。\n→ [[Obsidianの8リポジトリを試した]]"
+		},
+		{
+			"id": "dfb5ade47df2df77",
+			"type": "text",
+			"x": 0,
+			"y": 620,
+			"width": 1590,
+			"height": 140,
+			"text": "**Web Clipperと同じエンジンをCLIで:** `defuddle parse 記事 --json | knap render Templates/Knap/Clipping.md --data -` → `Clippings/` にノートが生成される"
+		}
+	],
+	"edges": [
+		{
+			"id": "37bd3fcb5eb02deb",
+			"fromNode": "7ba52300426e4494",
+			"toNode": "8a21cd02f62f3092",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top"
+		},
+		{
+			"id": "831c1285e08b529a",
+			"fromNode": "7ba52300426e4494",
+			"toNode": "f9870c185e2facac",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top"
+		},
+		{
+			"id": "8e8e363e31150c8c",
+			"fromNode": "7ba52300426e4494",
+			"toNode": "8394d4c9555698d2",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top"
+		},
+		{
+			"id": "fa392671bcc63720",
+			"fromNode": "7ba52300426e4494",
+			"toNode": "e44318321744f7e6",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top"
+		},
+		{
+			"id": "54ba3d048cfd1e8b",
+			"fromNode": "8a21cd02f62f3092",
+			"toNode": "67f02dad08baf357",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"label": "見た目を整える"
+		},
+		{
+			"id": "8488932bc1e5b9d5",
+			"fromNode": "f9870c185e2facac",
+			"toNode": "226750a97139100b",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"label": "新しい情報も追加"
+		},
+		{
+			"id": "b795e4f6bcb0fa7c",
+			"fromNode": "226750a97139100b",
+			"toNode": "8394d4c9555698d2",
+			"toEnd": "arrow",
+			"fromSide": "right",
+			"toSide": "left",
+			"label": "集めたものを並べる"
+		},
+		{
+			"id": "4e41f22ba3c05225",
+			"fromNode": "e44318321744f7e6",
+			"toNode": "afce573178bb2f71",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top",
+			"label": "足りなければ作る"
+		},
+		{
+			"id": "40947be635121aeb",
+			"fromNode": "e44318321744f7e6",
+			"toNode": "8a21cd02f62f3092",
+			"toEnd": "arrow",
+			"fromSide": "top",
+			"toSide": "top",
+			"color": "1",
+			"label": "ノートを書く・リンクする"
+		},
+		{
+			"id": "3a06e0f73aac9426",
+			"fromNode": "226750a97139100b",
+			"toNode": "dfb5ade47df2df77",
+			"toEnd": "arrow",
+			"fromSide": "bottom",
+			"toSide": "top"
+		}
+	]
+}
